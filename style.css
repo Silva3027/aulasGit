@@ -1,21 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body{
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    padding: 30px;    
+    padding: 5px;
+    text-align: center;    
 }
 h1{color: #333;}
 
 footer{
+    height: 100px;
     background-image: linear-gradient(to top left, whitesmoke, black);
     color: wheat;
     text-align: center;
     margin: 20px;
-    border: 1px solid blue;
+    border: 1px solid gray;
+    box-shadow: 1px 3px 10px gray;
+    border-radius: 10px;
+    padding-top: 5px;
 }
-
 
 footer div{
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: space-around;
     align-items: center;
+    height: 50%;
 }
