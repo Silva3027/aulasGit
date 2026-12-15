@@ -5,29 +5,33 @@
 }
 
 body{
+    width: 100vw;
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    padding: 5px;
+    padding: 10px;
     text-align: center;    
 }
 h1{color: #333;}
 
 footer{
+    width: 100%;
     height: 100px;
     background-image: linear-gradient(to top left, whitesmoke, black);
     color: seashell;
     text-align: center;
-    margin: 20px;
     border: 1px solid gray;
     box-shadow: 1px 3px 10px gray;
     border-radius: 10px;
-    padding-top: 5px;
+    padding: 5px;
+    position: fixed;
+    bottom: 0;
 }
 
 footer div{
+    width: 100%;
+    height: 50%;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
-    height: 50%;
 }
