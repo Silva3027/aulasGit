@@ -9,7 +9,10 @@ footer{
     background-image: linear-gradient(to top left, whitesmoke, black);
     color: wheat;
     text-align: center;
+    margin: 20px;
+    border: 1px solid blue;
 }
+
 
 footer div{
     display: flex;
