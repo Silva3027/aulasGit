@@ -11,3 +11,6 @@ Projeto do curso Técnico em Desenvolvimento de Sistemas.
 ## Autor
 Nome do estudante
 ## Como executar
+
+`Atividade de alteração do git `
+executar git status
